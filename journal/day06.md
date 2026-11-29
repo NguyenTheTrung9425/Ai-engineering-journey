@@ -1,0 +1,5 @@
+- Bình thường LLM trả về văn bản tự do cho người đọc.
+- Nhưng ở công ty thật, phần lớn ứng dụng AI không chỉ để chat — mà để trích xuất dữ liệu đưa vào Database / phần mềm khác. Ví dụ:
+- Đọc 1.000 cái CV → tự động trích xuất ra tên, số năm kinh nghiệm, danh sách kỹ năng, điểm phù hợp rồi lưu thẳng vào bảng SQL!
+- Nếu LLM trả lời kiểu văn bản tự do ("Ứng viên này tên Trung, có vẻ biết Python...") thì code không thể nào lưu vào Database được.
+- Structured Output cho phép bạn đưa cho Gemini một cái khuôn Pydantic (BaseModel) và ép: "Bắt buộc trả về 100% đúng JSON theo khuôn này, không nói thừa một chữ nào!".
