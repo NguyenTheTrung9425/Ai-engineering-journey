@@ -1,0 +1,3 @@
+- Khi train, ví dụ như bắt đầu bằng chữ T, nó sẽ id của T trong bảng, lấy điểm số, rồi tính xác xuất trong bảng đó, vì T biết trước đáp án là r nên nó sẽ xác xuất của 'r' trước xem có cao không, nếu thấp điều chỉnh lại, mục đích là tăng điểm cho 'r' lên, giảm điểm các chữ còn lại xuống
+
+- Lúc sinh chữ: nếu bắt đầu bằng chữ T, nó sẽ sử dụng bảng mà đã chuẩn hoá khi train trước đó, sau đó bốc ngẫu nhiên các chữ xuất hiện tiếp theo xác xuất cao nhất, sau đó nối lại
